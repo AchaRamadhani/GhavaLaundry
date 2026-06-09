@@ -66,4 +66,4 @@ ghava-laundry/
 ├── composer.lock
 ├── package.json
 ├── phpunit.xml
-└── vite.config.
+└── vite.config.js
