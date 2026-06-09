@@ -1,0 +1,4 @@
+/storage/logs/*
+/.env.local
+/.idea
+/.vscode

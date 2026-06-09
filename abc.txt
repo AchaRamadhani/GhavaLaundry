@@ -1,0 +1,69 @@
+ghava-laundry/
+├── app/
+│   ├── Console/
+│   │   └── Kernel.php
+│   ├── Exceptions/
+│   │   └── Handler.php
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── Controller.php
+│   │   │   ├── AdminTransaksiController.php
+│   │   │   └── TrackingController.php
+│   │   ├── Middleware/
+│   │   └── Kernel.php
+│   └── Models/
+│       ├── Admin.php
+│       ├── DetailTransaksi.php
+│       ├── PaketLaundry.php
+│       ├── Pelanggan.php
+│       └── Transaksi.php
+├── bootstrap/
+│   ├── app.php
+│   └── cache/
+├── config/
+│   ├── app.php
+│   ├── auth.php
+│   ├── database.php
+│   └── session.php
+├── database/
+│   ├── factories/
+│   ├── migrations/
+│   │   └── 2026_06_09_000001_create_ghava_laundry_tables.php
+│   └── seeders/
+│       └── GhavaLaundrySeeder.php
+├── public/
+│   ├── css/
+│   ├── js/
+│   ├── index.php
+│   └── .htaccess
+├── resources/
+│   ├── css/
+│   ├── js/
+│   └── views/
+│       ├── admin/
+│       │   └── transaksi/
+│       │       ├── create.blade.php
+│       │       └── index.blade.php
+│       └── tracking/
+│           └── index.blade.php
+├── routes/
+│   ├── api.php
+│   ├── channels.php
+│   ├── console.php
+│   └── web.php
+├── storage/
+│   ├── app/
+│   ├── framework/
+│   └── logs/
+├── tests/
+│   ├── Feature/
+│   └── Unit/
+├── .env
+├── .env.example
+├── .gitignore
+├── artisan
+├── composer.json
+├── composer.lock
+├── package.json
+├── phpunit.xml
+└── vite.config.js
